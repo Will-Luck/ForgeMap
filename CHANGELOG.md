@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.3] - 2026-12-27
+
+A rebuild with Go 1.27.5. ForgeMap itself is unchanged, and an upgrade needs
+no change to your settings.
+
+### Security
+
+- **Built with Go 1.27.5**, which fixes six vulnerabilities in Go's standard
+  library that the weekly scan found in the 0.3.2 binaries and image:
+  GO-2026-7037, GO-2026-7038, GO-2026-7039, GO-2026-7049, GO-2026-7051 and
+  GO-2026-7052. Most let crafted input use too much CPU or memory. The scan
+  shows that the affected code is in the binary, not that ForgeMap can be
+  attacked through it.
+
 ## [0.3.2] - 2026-11-21
 
 A security release, from a review of 0.3.1. An upgrade needs no change to
